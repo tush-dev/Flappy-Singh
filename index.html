@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flappy Singh</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="gameContainer">
+    <canvas id="gameCanvas" width="400" height="600"></canvas>
+    <div id="startScreen">
+      <h1>Flappy Singh</h1>
+      <p>Press SPACE or Click to Start</p>
+    </div>
+    <div id="gameOverScreen" class="hidden">
+      <h2>Game Over</h2>
+      <p>Score: <span id="finalScore">0</span></p>
+      <p>Best: <span id="bestScore">0</span></p>
+      <p id="restartText">Press SPACE or Click to Restart</p>
+    </div>
+    <div id="scoreDisplay">0</div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>

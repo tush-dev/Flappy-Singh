@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #1a1a2e;
+  font-family: 'Arial', sans-serif;
+  overflow: hidden;
+}
+
+#gameContainer {
+  position: relative;
+  border: 3px solid #e94560;
+  border-radius: 8px;
+  box-shadow: 0 0 30px rgba(233, 69, 96, 0.3);
+}
+
+#gameCanvas {
+  display: block;
+  background: #70c5ce;
+  cursor: pointer;
+}
+
+#startScreen,
+#gameOverScreen {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  user-select: none;
+  pointer-events: none;
+}
+
+#startScreen h1 {
+  font-size: 42px;
+  color: #e94560;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  margin-bottom: 16px;
+}
+
+#startScreen p {
+  font-size: 18px;
+  color: #ddd;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+#gameOverScreen h2 {
+  font-size: 36px;
+  color: #e94560;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  margin-bottom: 12px;
+}
+
+#gameOverScreen p {
+  font-size: 20px;
+  color: #ddd;
+  margin: 6px 0;
+}
+
+#gameOverScreen #finalScore {
+  font-weight: bold;
+  color: #ffd700;
+}
+
+#gameOverScreen #bestScore {
+  font-weight: bold;
+  color: #ffd700;
+}
+
+#gameOverScreen #restartText {
+  margin-top: 16px;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+#scoreDisplay {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 48px;
+  font-weight: bold;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  user-select: none;
+  pointer-events: none;
+}
+
+.hidden {
+  display: none !important;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
